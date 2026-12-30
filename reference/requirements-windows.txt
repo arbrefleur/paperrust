@@ -178,7 +178,7 @@ tiktoken==0.12.0
 tinytag==2.3.0
 # ausgelassen: tokenizers==0.22.2  (nur via transformers)
 # ausgelassen: torch==2.14.0+cpu  (nur paperless_ai (lokale Embeddings); ~1 GB, AI ist in der Referenz aus)
-tornado==6.5.9
+tornado==6.6.1
 tqdm==4.67.3
 # ausgelassen: transformers==5.13.1  (nur via sentence-transformers)
 turbohtml==1.15.3
