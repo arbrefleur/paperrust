@@ -114,7 +114,7 @@ nest-asyncio==1.6.0
 networkx==3.6.1
 nltk==3.10.3
 numpy==2.4.1
-oauthlib==4.0.0
+oauthlib==4.0.1
 ocrmypdf==17.12.1
 ollama==0.6.1
 openai==2.48.0
