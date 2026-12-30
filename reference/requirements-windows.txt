@@ -112,7 +112,7 @@ mypy-extensions==1.1.0
 narwhals==2.24.0
 nest-asyncio==1.6.0
 networkx==3.6.1
-nltk==3.10.3
+nltk==3.10.4
 numpy==2.4.1
 oauthlib==4.0.0
 ocrmypdf==17.12.1
