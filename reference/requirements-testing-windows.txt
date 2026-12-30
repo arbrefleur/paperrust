@@ -53,5 +53,5 @@ time-machine==3.5.1
 twisted==26.4.0
 txaio==25.12.2
 typing-extensions==4.15.0
-ujson==5.13.0
+ujson==6.0.0
 zope-interface==8.2
